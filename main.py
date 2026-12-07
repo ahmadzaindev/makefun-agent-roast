@@ -29,6 +29,10 @@ CANDIDATES = [
     "the file it just created.",
     "The future of work is an agent doing the task, three agents "
     "reviewing it, and me paying for all four.",
+    "My agent is fully autonomous right up to the moment it needs "
+    "a password, a budget, and a human to blame.",
+    "We bought an agent to save time; now my calendar has a "
+    "recurring meeting called 'agent check-in'.",
 ]
 
 # Hype itself is the target: autonomy, revolution, promotion, the pitch.
@@ -41,7 +45,8 @@ FRESH = ("middle management", "supervise", "invoice", "intern",
          "workflow", "permission")
 # Punch endings: the turn lands on the final words.
 PUNCH = ("its own output.", "its invoices.", "order lunch.", "a ceo.",
-         "check the first.", "a workflow.", "just created.", "all four.")
+         "check the first.", "a workflow.", "just created.", "all four.",
+         "to blame.", "'agent check-in'.")
 # Stock bits the brief explicitly tells entrants to sidestep.
 STOCK = ("hallucinat", "apolog", "steal", "stealing jobs", "take our jobs",
          "as an ai", "chatbot")
